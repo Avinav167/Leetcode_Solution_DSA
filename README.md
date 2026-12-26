@@ -15,10 +15,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0344-reverse-string) |
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0344-reverse-string) |
 ## Array
 |  |
