@@ -12,10 +12,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0069-sqrtx) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Two Pointers
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0125-valid-palindrome) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0344-reverse-string](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0344-reverse-string) |
 ## String
 |  |
@@ -25,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0169-majority-element) |
 | [0485-max-consecutive-ones](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0485-max-consecutive-ones) |
 ## Hash Table
