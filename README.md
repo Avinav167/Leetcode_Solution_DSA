@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0345-reverse-vowels-of-a-string) |
+| [0389-find-the-difference](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0392-is-subsequence) |
 ## Array
 |  |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0169-majority-element) |
+| [0389-find-the-difference](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0389-find-the-difference) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -54,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0169-majority-element) |
+| [0389-find-the-difference](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0389-find-the-difference) |
 | [0977-squares-of-a-sorted-array](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Counting
 |  |
@@ -63,4 +66,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0392-is-subsequence) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0389-find-the-difference](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0389-find-the-difference) |
 <!---LeetCode Topics End-->
