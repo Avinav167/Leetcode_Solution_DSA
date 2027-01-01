@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0485-max-consecutive-ones) |
+| [0643-maximum-average-subarray-i](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0977-squares-of-a-sorted-array](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |
@@ -70,4 +71,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0389-find-the-difference) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/Avinav167/Leetcode_Solution_DSA/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
