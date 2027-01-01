@@ -10,12 +10,9 @@ class Solution {
         if(windowavg>=threshold){
             count++;
         }
-        double maxavg=windowavg;
         for(int i=k;i<arr.length;i++){
             windowsum+=arr[i]-arr[i-k];
-            windowavg=windowsum/k;
-            if(windowavg>=threshold){
-                maxavg=Math.max(maxavg,windowavg);
+            if(windowsum>=k*threshold){
                 count++;
             }
         }
